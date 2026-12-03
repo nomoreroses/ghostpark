@@ -59,10 +59,12 @@
    "genre": "dark metalcore",
    "mood": "Dark, Emotional, Atmospheric",
    "bpm": "166",
-   "key": "",
+   "key": "C minor",
    "tk": "20914803",
    "yt": "a8tJVtMz16o",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars2024b2v2-1-.png",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK20914803"
   },
   {
    "slug": "black-flame",
@@ -71,10 +73,12 @@
    "genre": "metalcore",
    "mood": "Dark, Aggressive, Emotional",
    "bpm": "128",
-   "key": "",
+   "key": "G\u266f minor",
    "tk": "20796864",
    "yt": "U2Ao4T2v96M",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars2024b2kk.png",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK20796864"
   },
   {
    "slug": "willow",
@@ -86,7 +90,9 @@
    "key": "B minor",
    "tk": "20846899",
    "yt": "akbtlyQOURc",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars2024b2v2.png",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK20846899"
   },
   {
    "slug": "blue-remains",
@@ -95,10 +101,12 @@
    "genre": "metalcore",
    "mood": "Dark, Heavy, Emotional",
    "bpm": "105",
-   "key": "",
+   "key": "F minor",
    "tk": "24291607",
    "yt": "ndmGznKi8NE",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "artwork.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK24291607"
   },
   {
    "slug": "margaret",
@@ -152,6 +160,7 @@
    "key": "",
    "tk": "25064736",
    "yt": "",
+   "ok": false,
    "buy": "https://www.beatstars.com/ghostpark"
   },
   {
@@ -301,10 +310,12 @@
    "genre": "metalcore",
    "mood": "",
    "bpm": "105",
-   "key": "",
+   "key": "E\u266d minor",
    "tk": "22901317",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "0fc8893aff25ef48d2eb0e9b469b7fd0.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK22901317"
   },
   {
    "slug": "veli-lies",
@@ -313,10 +324,12 @@
    "genre": "metalcore",
    "mood": "",
    "bpm": "153",
-   "key": "",
+   "key": "C\u266f minor",
    "tk": "22708319",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "64ddb47b1ccac33cf1ba33c35ba2dd93.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK22708319"
   },
   {
    "slug": "5050",
@@ -325,10 +338,12 @@
    "genre": "metalcore",
    "mood": "",
    "bpm": "130",
-   "key": "",
+   "key": "E minor",
    "tk": "22632712",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "6906f8c3ca34fc24f72ba26b38970cb7.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK22632712"
   },
   {
    "slug": "true-love-means-letting-go",
@@ -337,10 +352,12 @@
    "genre": "emo / alternative rock",
    "mood": "",
    "bpm": "170",
-   "key": "",
+   "key": "B major",
    "tk": "18153592",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-6-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK18153592"
   },
   {
    "slug": "martyrs",
@@ -349,10 +366,12 @@
    "genre": "emo / alternative rock",
    "mood": "",
    "bpm": "135",
-   "key": "",
+   "key": "E\u266d minor",
    "tk": "17592838",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-7-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK17592838"
   },
   {
    "slug": "missing-from-within",
@@ -364,6 +383,7 @@
    "key": "",
    "tk": "25422542",
    "yt": "",
+   "ok": false,
    "buy": "https://www.beatstars.com/ghostpark"
   },
   {
@@ -373,10 +393,12 @@
    "genre": "metalcore",
    "mood": "",
    "bpm": "122",
-   "key": "",
+   "key": "B\u266d minor",
    "tk": "20750120",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars20242.png",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK20750120"
   },
   {
    "slug": "trauma",
@@ -385,10 +407,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "170",
-   "key": "",
+   "key": "E\u266d minor",
    "tk": "20401212",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-2-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK20401212"
   },
   {
    "slug": "chemical",
@@ -397,10 +421,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "147",
-   "key": "",
+   "key": "F major",
    "tk": "18602264",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-3-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK18602264"
   },
   {
    "slug": "strangled-by-every-mistake",
@@ -409,10 +435,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "140",
-   "key": "",
+   "key": "F minor",
    "tk": "18221262",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-4-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK18221262"
   },
   {
    "slug": "the-reaper",
@@ -421,10 +449,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "90",
-   "key": "",
+   "key": "E\u266d major",
    "tk": "17500362",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-17-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK17500362"
   },
   {
    "slug": "last-dive",
@@ -433,10 +463,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "110",
-   "key": "",
+   "key": "G\u266f minor",
    "tk": "16795075",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-12-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK16795075"
   },
   {
    "slug": "neural-network",
@@ -445,10 +477,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "150",
-   "key": "",
+   "key": "D minor",
    "tk": "16163042",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-14-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK16163042"
   },
   {
    "slug": "sleepless-soul",
@@ -457,10 +491,12 @@
    "genre": "emo rap rock",
    "mood": "",
    "bpm": "106",
-   "key": "",
+   "key": "D major",
    "tk": "15776717",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "0f27bddd71254d259ca0e04e63d0a043jpeg.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK15776717"
   },
   {
    "slug": "maybe-its-true",
@@ -469,10 +505,12 @@
    "genre": "rock / metal",
    "mood": "",
    "bpm": "90",
-   "key": "",
+   "key": "E\u266d major",
    "tk": "15650199",
    "yt": "",
-   "buy": "https://www.beatstars.com/ghostpark"
+   "art": "-templatebeatstars-20-.jpg",
+   "ok": true,
+   "buy": "https://www.beatstars.com/TK15650199"
   }
  ]
 }
