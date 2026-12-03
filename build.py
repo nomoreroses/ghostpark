@@ -4,13 +4,13 @@ import base64
 def cover(b):
     j = json.dumps({"bucket": "prod-bts-track", "key": "prod/track/artwork/TK" + b['tk'] + "/" + b['art'], "edits": {"resize": {"fit": "fill", "width": 400, "height": 400}, "toFormat": "webp"}}, separators=(',', ':'))
     return "https://cdn5.beatstars.com/" + base64.b64encode(j.encode()).decode()
-for b in B: b['buy'] = ('https://www.beatstars.com/TK' + b['tk']) if b.get('ok') else S['store']
-CSS = "body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px;background:#0e0e10;color:#eee}a{color:#ff6b57}h1,h2{line-height:1.2}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #333;padding:8px;text-align:left}.btn{display:inline-block;background:#ff6b57;color:#000;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700}.card{border:1px solid #333;border-radius:8px;padding:14px;margin:12px 0}"
+for b in B: b['buy'] = ('https://www.beatstars.com/beat/' + b['slug'] + '-' + b['tk']) if b.get('ok') else S['store']
+CSS = "body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px;background:#0e0e10;color:#eee}a{color:#ff6b57}.logo{max-width:320px;height:auto;filter:invert(1);mix-blend-mode:screen}h1,h2{line-height:1.2}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #333;padding:8px;text-align:left}.btn{display:inline-block;background:#ff6b57;color:#000;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700}.card{border:1px solid #333;border-radius:8px;padding:14px;margin:12px 0}"
 lic = lambda: "".join(f"<tr><td>{e(n)}</td><td>{e(f)}</td><td>\x24{p}</td></tr>" for n, f, p in S['licenses'])
 def page(t, desc, url, body, ld):
     return (f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{e(t)}</title>"
             f"<meta name='description' content='{e(desc)}'><link rel='canonical' href='{url}'><meta property='og:title' content='{e(t)}'><meta property='og:description' content='{e(desc)}'><meta property='og:type' content='website'>"
-            f"<style>{CSS}</style><script type='application/ld+json'>{json.dumps(ld)}</script></head><body><p><a href='{base}/'>Ghostpark</a> · <a href='{S['store']}'>BeatStars store</a></p>{body}<hr>"
+            f"<style>{CSS}</style><script type='application/ld+json'>{json.dumps(ld)}</script></head><body><p><a href='{base}/'><img class='logo' src='{base}/assets/logo.png' alt='Ghostpark logo' width='320'></a></p><p><a href='{base}/'>Home</a> · <a href='{S['store']}'>BeatStars store</a></p>{body}<hr>"
             f"<p>Producer: Ghostpark (Ghostpark Records), France. <a href='{S['youtube']}'>YouTube</a> · <a href='{S['instagram']}'>Instagram @ghxstprk</a></p></body></html>")
 def w(path, text):
     os.makedirs(os.path.dirname(path) or '.', exist_ok=True); open(path, 'w').write(text)
