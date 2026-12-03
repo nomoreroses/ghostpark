@@ -1,6 +1,10 @@
 import json, os, html
 d = json.load(open('beats.json')); S = d['site']; B = d['beats']; base = S['base']; e = html.escape
-for b in B: b['buy'] = 'https://www.beatstars.com/TK' + b['tk']
+import base64
+def cover(b):
+    j = json.dumps({"bucket": "prod-bts-track", "key": "prod/track/artwork/TK" + b['tk'] + "/" + b['art'], "edits": {"resize": {"fit": "fill", "width": 400, "height": 400}, "toFormat": "webp"}}, separators=(',', ':'))
+    return "https://cdn5.beatstars.com/" + base64.b64encode(j.encode()).decode()
+for b in B: b['buy'] = ('https://www.beatstars.com/TK' + b['tk']) if b.get('ok') else S['store']
 CSS = "body{font:16px/1.6 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px;background:#0e0e10;color:#eee}a{color:#ff6b57}h1,h2{line-height:1.2}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #333;padding:8px;text-align:left}.btn{display:inline-block;background:#ff6b57;color:#000;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700}.card{border:1px solid #333;border-radius:8px;padding:14px;margin:12px 0}"
 lic = lambda: "".join(f"<tr><td>{e(n)}</td><td>{e(f)}</td><td>\x24{p}</td></tr>" for n, f, p in S['licenses'])
 def page(t, desc, url, body, ld):
@@ -22,7 +26,8 @@ for b in B:
     sp = ([("Reference artists", b['refs'])] if b['refs'] else []) + [("Genre", b['genre'])] + ([("Mood", b['mood'])] if b['mood'] else []) + ([("BPM", b['bpm'])] if b['bpm'] else []) + ([("Key", b['key'])] if b['key'] else []) + [("Format", "Instrumental, WAV/MP3, stems with Premium")]
     rows = "".join(f"<tr><th>{k}</th><td>{e(v)}</td></tr>" for k, v in sp)
     vid = f"<h2>Listen</h2><p><iframe width='560' height='315' src='https://www.youtube.com/embed/{b['yt']}' title='{e(b['title'])}' loading='lazy' allowfullscreen></iframe></p>" if b.get('yt') else ""
-    body = (f"<h1>{e(t)}</h1><p>{e(desc)}</p><p><a class='btn' href='{b['buy']}'>License this beat on BeatStars</a></p><table>{rows}</table>"
+    img = f"<p><img src='{cover(b)}' alt='{e(b['title'])} {e(b['genre'])} instrumental cover art' width='300' height='300'></p>" if b.get('art') else ""
+    body = (f"<h1>{e(t)}</h1>{img}<p>{e(desc)}</p><p><a class='btn' href='{b['buy']}'>License this beat on BeatStars</a></p><table>{rows}</table>"
             f"<h2>Licenses</h2><table><tr><th>License</th><th>Files</th><th>Price</th></tr>{lic()}</table><p>Free tagged MP3 for non-profit use. Bulk deal: buy 2, get 1 free.</p>{vid}"
             "<h2>FAQ</h2><p><b>Is this beat for sale?</b> Yes, licenses start at $19 on BeatStars.</p><p><b>Can I use it for free?</b> A free tagged MP3 is available for non-profit use; commercial use needs a paid license.</p>"
             "<p><b>Who is it for?</b> Vocalists and bands who need an instrumental to record on.</p><p><a href='" + base + "/'>All beats</a></p>")
