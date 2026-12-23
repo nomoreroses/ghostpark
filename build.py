@@ -4,7 +4,7 @@ import base64
 def cover(b):
     j = json.dumps({"bucket": "prod-bts-track", "key": "prod/track/artwork/TK" + b['tk'] + "/" + b['art'], "edits": {"resize": {"fit": "fill", "width": 400, "height": 400}, "toFormat": "webp"}}, separators=(',', ':'))
     return "https://cdn5.beatstars.com/" + base64.b64encode(j.encode()).decode()
-for b in B: b['buy'] = ('https://www.beatstars.com/beat/' + b['slug'] + '-' + b['tk']) if b.get('ok') else S['store']
+for b in B: b['buy'] = ('https://www.beatstars.com/beat/' + b['slug'] + '-' + b['tk']) if b.get('ok') else ('https://www.beatstars.com/TK' + b['tk'])
 # Artists cited by at least MIN_STYLE beats get their own "<artist> type beats" page
 MIN_STYLE = 3
 artists = lambda b: [a.strip() for a in b['refs'].split(' x ') if a.strip()]
@@ -12,6 +12,7 @@ slugify = lambda t: re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')
 STYLES = {}
 for b in B:
     for a in artists(b): STYLES.setdefault(a, []).append(b)
+REFS = sorted((a for a, l in STYLES.items() if len(l) > 1), key=lambda a: -len(STYLES[a]))  # artists named on the home page
 STYLES = dict(sorted(((a, l) for a, l in STYLES.items() if len(l) >= MIN_STYLE), key=lambda x: -len(x[1])))
 style_url = lambda a: f"{base}/styles/{slugify(a)}/"
 beat_url = lambda b: f"{base}/beats/{b['slug']}/"
@@ -74,7 +75,7 @@ for a, beats in STYLES.items():
 rows = "".join(f"<tr><td><a href='{base}/beats/{b['slug']}/'>{e(b['title'])}</a></td><td>{e(b['refs'] or b['genre'])}</td><td>{e(b['bpm'] or '-')}</td><td>{e(b['key'] or '-')}</td><td><a href='{b['buy']}'>Buy</a></td></tr>" for b in B)
 desc = "Metalcore, post-hardcore and alternative rock type beats by Ghostpark. Instrumentals for singers and bands, licenses from $19, free tagged MP3 for non-profit use."
 style_links = " · ".join(f"<a href='{style_url(a)}'>{e(a)} type beats</a> ({len(l)})" for a, l in STYLES.items())
-body = (f"<h1>Metalcore type beats for singers and bands</h1><p>{e(desc)} Style references: {e(', '.join(STYLES))}.</p>"
+body = (f"<h1>Metalcore type beats for singers and bands</h1><p>{e(desc)} Style references: {e(', '.join(REFS))}.</p>"
         f"<p><a class='btn' href='{S['store']}'>Browse all beats on BeatStars</a></p><h2>Browse by style</h2><p>{style_links}</p><h2>Beat catalog ({len(B)} beats)</h2><div class='scroll'><table><tr><th>Beat</th><th>Style</th><th>BPM</th><th>Key</th><th></th></tr>{rows}</table></div>"
         f"<h2>Licenses</h2><table><tr><th>License</th><th>Files</th><th>Price</th></tr>{lic()}</table><p>Free tagged MP3 downloads for previews. Bulk deal: buy 2, get 1 free. Custom songs, mixing and mastering available.</p>"
         "<h2>FAQ</h2><div class='card'><b>Where can I find a metalcore beat?</b> Ghostpark publishes modern metalcore instrumentals with instant download on BeatStars.</div>"
@@ -84,7 +85,7 @@ ld = [{"@context": "https://schema.org", "@type": "Person", "name": "Ghostpark",
       {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": "Where can I find a metalcore beat?", "acceptedAnswer": {"@type": "Answer", "text": "Ghostpark publishes modern metalcore instrumentals with instant download on BeatStars."}},
         {"@type": "Question", "name": "How much does a metalcore beat cost?", "acceptedAnswer": {"@type": "Answer", "text": "From $19 (Starter MP3) to $349 (Exclusive)."}}]}]
-w('index.html', page("Metalcore Type Beats – Bad Omens, BMTH, Falling In Reverse | Ghostpark", desc, base + "/", body, ld))
+w('index.html', page("Metalcore Type Beats – Bad Omens, BMTH, Architects | Ghostpark", desc, base + "/", body, ld))
 w('robots.txt', f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
 w('sitemap.xml', "<?xml version='1.0' encoding='UTF-8'?><urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>" + "".join(f"<url><loc>{u}</loc></url>" for u in [base + "/"] + [style_url(a) for a in STYLES] + [f"{base}/beats/{b['slug']}/" for b in B]) + "</urlset>")
 def line(b):
