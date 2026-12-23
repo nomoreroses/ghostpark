@@ -38,6 +38,13 @@
 - [Sleepless Soul (Lil Peep)](https://nomoreroses.github.io/ghostpark/beats/sleepless-soul/): emo rap rock, 106 BPM, D major. Buy: https://www.beatstars.com/beat/sleepless-soul-15776717
 - [Maybe it's true](https://nomoreroses.github.io/ghostpark/beats/maybe-its-true/): rock / metal, 90 BPM, E♭ major. Buy: https://www.beatstars.com/beat/maybe-its-true-15650199
 
+## Styles
+- [Bring Me The Horizon type beats](https://nomoreroses.github.io/ghostpark/styles/bring-me-the-horizon/): 13 beats
+- [Bad Omens type beats](https://nomoreroses.github.io/ghostpark/styles/bad-omens/): 9 beats
+- [Falling In Reverse type beats](https://nomoreroses.github.io/ghostpark/styles/falling-in-reverse/): 5 beats
+- [The Plot In You type beats](https://nomoreroses.github.io/ghostpark/styles/the-plot-in-you/): 5 beats
+- [Linkin Park type beats](https://nomoreroses.github.io/ghostpark/styles/linkin-park/): 3 beats
+
 ## Licenses (USD)
 - Starter: MP3, $19
 - Standard: MP3 + WAV, $39
