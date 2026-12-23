@@ -27,7 +27,7 @@
   {
    "slug": "crooked-mirrors",
    "title": "Crooked Mirrors",
-   "refs": "Bad Omens x Bring Me The Horizon",
+   "refs": "Bad Omens x Bring Me The Horizon x Architects",
    "genre": "modern metalcore",
    "mood": "Dark, Emotional, Heavy",
    "bpm": "89",
@@ -111,7 +111,7 @@
   {
    "slug": "margaret",
    "title": "Margaret",
-   "refs": "Bring Me The Horizon x Bad Omens",
+   "refs": "Bring Me The Horizon x Bad Omens x Architects",
    "genre": "metalcore",
    "mood": "Dark, Heavy, Emotional",
    "bpm": "155",
@@ -145,7 +145,7 @@
    "bpm": "134",
    "key": "F\u266f major",
    "tk": "25375716",
-   "yt": "",
+   "yt": "sNODGriGjx0",
    "art": "artwork.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/dehiscence-25375716"
@@ -159,9 +159,9 @@
    "bpm": "140",
    "key": "",
    "tk": "25064736",
-   "yt": "",
+   "yt": "50QDmuUtf9Q",
    "ok": false,
-   "buy": "https://www.beatstars.com/ghostpark"
+   "buy": "https://www.beatstars.com/TK25064736"
   },
   {
    "slug": "magnolia",
@@ -172,7 +172,7 @@
    "bpm": "115",
    "key": "B\u266d major",
    "tk": "25005214",
-   "yt": "",
+   "yt": "y7fvwq5_4to",
    "art": "artwork.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/magnolia-25005214"
@@ -186,7 +186,7 @@
    "bpm": "85 / 170",
    "key": "B\u266d major",
    "tk": "23870852",
-   "yt": "",
+   "yt": "CR93T5X1uJk",
    "art": "artwork.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/dernier-souffle-23870852"
@@ -222,13 +222,13 @@
   {
    "slug": "disolve",
    "title": "Disolve",
-   "refs": "",
+   "refs": "The Plot In You x Bad Omens",
    "genre": "metalcore",
    "mood": "",
    "bpm": "123",
    "key": "F minor",
    "tk": "23423427",
-   "yt": "",
+   "yt": "q2JeRHN8tBo",
    "art": "4a56a334dc314a4f027a13024493ab35.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/disolve-23423427"
@@ -256,7 +256,7 @@
    "bpm": "112",
    "key": "B minor",
    "tk": "22946771",
-   "yt": "",
+   "yt": "mUVp5PcVOrg",
    "art": "8a6cd4ef3e57d53bc2cea0aee1ecc026.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/dark-water-22946771"
@@ -264,13 +264,13 @@
   {
    "slug": "colors",
    "title": "Colors",
-   "refs": "",
+   "refs": "The Plot In You x Bad Omens",
    "genre": "metalcore",
    "mood": "",
    "bpm": "160",
    "key": "G minor",
    "tk": "22925548",
-   "yt": "",
+   "yt": "3K5lYjl9NrE",
    "art": "",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/colors-22925548"
@@ -284,7 +284,7 @@
    "bpm": "170",
    "key": "C minor",
    "tk": "22917794",
-   "yt": "",
+   "yt": "K9AzTo1z94w",
    "art": "56c08919c454a0c3140868da5142af81.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/astrae-22917794"
@@ -298,7 +298,7 @@
    "bpm": "151",
    "key": "G minor",
    "tk": "22910973",
-   "yt": "",
+   "yt": "X_6HNTxIjr8",
    "art": "f7b69368b2255a6440e38705f64cb043.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/vyra-22910973"
@@ -312,7 +312,7 @@
    "bpm": "105",
    "key": "E\u266d minor",
    "tk": "22901317",
-   "yt": "",
+   "yt": "lWFcFvw5gkA",
    "art": "0fc8893aff25ef48d2eb0e9b469b7fd0.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/fireflickers-22901317"
@@ -326,7 +326,7 @@
    "bpm": "153",
    "key": "C\u266f minor",
    "tk": "22708319",
-   "yt": "",
+   "yt": "XkzFc9PGqZg",
    "art": "64ddb47b1ccac33cf1ba33c35ba2dd93.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/veli-lies-22708319"
@@ -340,7 +340,7 @@
    "bpm": "130",
    "key": "E minor",
    "tk": "22632712",
-   "yt": "",
+   "yt": "MGaKUI8iApc",
    "art": "6906f8c3ca34fc24f72ba26b38970cb7.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/5050-22632712"
@@ -354,7 +354,7 @@
    "bpm": "170",
    "key": "B major",
    "tk": "18153592",
-   "yt": "",
+   "yt": "TfqwEGvawME",
    "art": "-templatebeatstars-6-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/true-love-means-letting-go-18153592"
@@ -362,13 +362,13 @@
   {
    "slug": "martyrs",
    "title": "MARTYRS",
-   "refs": "",
+   "refs": "Bring Me The Horizon x Bad Omens",
    "genre": "emo / alternative rock",
    "mood": "",
    "bpm": "135",
    "key": "E\u266d minor",
    "tk": "17592838",
-   "yt": "",
+   "yt": "QAtCW5Y8zMU",
    "art": "-templatebeatstars-7-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/martyrs-17592838"
@@ -382,9 +382,9 @@
    "bpm": "132",
    "key": "",
    "tk": "25422542",
-   "yt": "",
+   "yt": "xQK9ZsL1mno",
    "ok": false,
-   "buy": "https://www.beatstars.com/ghostpark"
+   "buy": "https://www.beatstars.com/TK25422542"
   },
   {
    "slug": "volumes",
@@ -395,7 +395,7 @@
    "bpm": "122",
    "key": "B\u266d minor",
    "tk": "20750120",
-   "yt": "",
+   "yt": "UQyjb1kNoW0",
    "art": "-templatebeatstars20242.png",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/volumes-20750120"
@@ -403,13 +403,13 @@
   {
    "slug": "trauma",
    "title": "TRAUMA",
-   "refs": "",
+   "refs": "Bring Me The Horizon x Linkin Park x Bad Omens",
    "genre": "rock / metal",
    "mood": "",
    "bpm": "170",
    "key": "E\u266d minor",
    "tk": "20401212",
-   "yt": "",
+   "yt": "wCwcafNNy9o",
    "art": "-templatebeatstars-2-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/trauma-20401212"
@@ -417,13 +417,13 @@
   {
    "slug": "chemical",
    "title": "Chemical",
-   "refs": "",
+   "refs": "Bring Me The Horizon x Motionless In White",
    "genre": "rock / metal",
    "mood": "",
    "bpm": "147",
    "key": "F major",
    "tk": "18602264",
-   "yt": "",
+   "yt": "EdJXoWcRep0",
    "art": "-templatebeatstars-3-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/chemical-18602264"
@@ -445,13 +445,13 @@
   {
    "slug": "the-reaper",
    "title": "THE REAPER",
-   "refs": "",
+   "refs": "Bad Omens x Bring Me The Horizon",
    "genre": "rock / metal",
    "mood": "",
    "bpm": "90",
    "key": "E\u266d major",
    "tk": "17500362",
-   "yt": "",
+   "yt": "ckC-h-S03lI",
    "art": "-templatebeatstars-17-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/the-reaper-17500362"
@@ -459,13 +459,13 @@
   {
    "slug": "last-dive",
    "title": "Last Dive",
-   "refs": "",
+   "refs": "Bad Omens x Bring Me The Horizon",
    "genre": "rock / metal",
    "mood": "",
    "bpm": "110",
    "key": "G\u266f minor",
    "tk": "16795075",
-   "yt": "",
+   "yt": "7Np3MSJC_bY",
    "art": "-templatebeatstars-12-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/last-dive-16795075"
@@ -493,7 +493,7 @@
    "bpm": "106",
    "key": "D major",
    "tk": "15776717",
-   "yt": "",
+   "yt": "RVW5Lt5nXC0",
    "art": "0f27bddd71254d259ca0e04e63d0a043jpeg.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/sleepless-soul-15776717"
@@ -501,13 +501,13 @@
   {
    "slug": "maybe-its-true",
    "title": "Maybe it's true",
-   "refs": "",
+   "refs": "Bad Omens x Bring Me The Horizon",
    "genre": "rock / metal",
    "mood": "",
    "bpm": "90",
    "key": "E\u266d major",
    "tk": "15650199",
-   "yt": "",
+   "yt": "Mv2Txh02sRI",
    "art": "-templatebeatstars-20-.jpg",
    "ok": true,
    "buy": "https://www.beatstars.com/beat/maybe-its-true-15650199"
