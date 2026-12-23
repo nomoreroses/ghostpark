@@ -16,7 +16,7 @@
 - [Dernier Souffle (PVRIS x Rivals x Paramore)](https://nomoreroses.github.io/ghostpark/beats/dernier-souffle/): alternative rock, 85 / 170 BPM, B♭ major. Buy: https://www.beatstars.com/beat/dernier-souffle-23870852
 - [Steel Pulse Rush (Bring Me The Horizon x Carpenter Brut)](https://nomoreroses.github.io/ghostpark/beats/steel-pulse-rush/): metalcore, 150 BPM, F minor. Buy: https://www.beatstars.com/beat/steel-pulse-rush-23734202
 - [VESPER (Bring Me The Horizon x Bad Omens x Falling In Reverse)](https://nomoreroses.github.io/ghostpark/beats/vesper/): metalcore, 140 BPM, F minor. Buy: https://www.beatstars.com/beat/vesper-23551255
-- [Disolve](https://nomoreroses.github.io/ghostpark/beats/disolve/): metalcore, 123 BPM, F minor. Buy: https://www.beatstars.com/beat/disolve-23423427
+- [Disolve (The Plot In You x Bad Omens)](https://nomoreroses.github.io/ghostpark/beats/disolve/): metalcore, 123 BPM, F minor. Buy: https://www.beatstars.com/beat/disolve-23423427
 - [BIRDCAGE (The Amity Affliction x The Plot In You)](https://nomoreroses.github.io/ghostpark/beats/birdcage/): metalcore, 114 BPM, F minor. Buy: https://www.beatstars.com/beat/birdcage-23198214
 - [DARK WATER (The Plot In You x The Devil Wears Prada)](https://nomoreroses.github.io/ghostpark/beats/dark-water/): metalcore, 112 BPM, B minor. Buy: https://www.beatstars.com/beat/dark-water-22946771
 - [Colors (The Plot In You x Bad Omens)](https://nomoreroses.github.io/ghostpark/beats/colors/): metalcore, 160 BPM, G minor. Buy: https://www.beatstars.com/beat/colors-22925548
@@ -40,8 +40,8 @@
 
 ## Styles
 - [Bring Me The Horizon type beats](https://nomoreroses.github.io/ghostpark/styles/bring-me-the-horizon/): 19 beats
-- [Bad Omens type beats](https://nomoreroses.github.io/ghostpark/styles/bad-omens/): 15 beats
-- [The Plot In You type beats](https://nomoreroses.github.io/ghostpark/styles/the-plot-in-you/): 6 beats
+- [Bad Omens type beats](https://nomoreroses.github.io/ghostpark/styles/bad-omens/): 16 beats
+- [The Plot In You type beats](https://nomoreroses.github.io/ghostpark/styles/the-plot-in-you/): 7 beats
 - [Falling In Reverse type beats](https://nomoreroses.github.io/ghostpark/styles/falling-in-reverse/): 5 beats
 - [Linkin Park type beats](https://nomoreroses.github.io/ghostpark/styles/linkin-park/): 4 beats
 
